@@ -60,7 +60,7 @@ Tao Yu†, Yifei Qu†, **Zhiqing Cui†** (Project Leader), Pengfei Zhou, Zhong
 
 † Equal contribution
 </div>
-<div class='paper-box-image'><a href='images/scope-router.png' target="_blank" rel="noopener" aria-label="Open original figure for SCOPE-Router in color"><img src='images/scope-router.png' alt="SCOPE-Router" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/scope-router.png' target="_blank" rel="noopener" aria-label="Open original figure for SCOPE-Router in color"><img src='images/scope-router.png' alt="SCOPE-Router" width="1600" height="844" loading="eager" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -73,7 +73,7 @@ Tao Yu†, Yifei Qu†, **Zhiqing Cui†** (Project Leader), Pengfei Zhou, Zhong
 
 **NeurIPS FMTS 2026**
 </div>
-<div class='paper-box-image paper-box-image--earthverse'><a href='images/earthverse.png' target="_blank" rel="noopener" aria-label="Open original figure for EarthVerse in color"><img src='images/earthverse.png' alt="EarthVerse" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image paper-box-image--earthverse'><a href='images/earthverse.png' target="_blank" rel="noopener" aria-label="Open original figure for EarthVerse in color"><img src='images/earthverse.png' alt="EarthVerse" width="1704" height="1789" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -88,7 +88,7 @@ Tao Yu†, Yifei Qu†, **Zhiqing Cui†** (Project Leader), Pengfei Zhou, Zhong
 
 <span class="publication-highlight">✦ Initial Review Score · Top 0.6%</span>
 </div>
-<div class='paper-box-image'><a href='images/Augur.png' target="_blank" rel="noopener" aria-label="Open original figure for Augur in color"><img src='images/Augur.png' alt="Augur" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/Augur.png' target="_blank" rel="noopener" aria-label="Open original figure for Augur in color"><img src='images/Augur.png' alt="Augur" width="862" height="526" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -103,7 +103,7 @@ Jiaming Ma†, **Zhiqing Cui†**, Binwu Wang, Pengkun Wang, Zhengyang Zhou, Zhe
 
 † Equal contribution
 </div>
-<div class='paper-box-image'><a href='images/CauAir.png' target="_blank" rel="noopener" aria-label="Open original figure for CauAir in color"><img src='images/CauAir.png' alt="CauAir" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/CauAir.png' target="_blank" rel="noopener" aria-label="Open original figure for CauAir in color"><img src='images/CauAir.png' alt="CauAir" width="1076" height="815" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -118,7 +118,7 @@ Jiaming Ma†, **Zhiqing Cui†**, Binwu Wang, Pengkun Wang, Zhengyang Zhou, Zhe
 
 † Equal contribution
 </div>
-<div class='paper-box-image'><a href='images/madgcn.png' target="_blank" rel="noopener" aria-label="Open original figure for MADGCN in color"><img src='images/madgcn.png' alt="MADGCN" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/madgcn.png' target="_blank" rel="noopener" aria-label="Open original figure for MADGCN in color"><img src='images/madgcn.png' alt="MADGCN" width="1417" height="998" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -131,7 +131,7 @@ Jiaming Ma†, **Zhiqing Cui†**, Binwu Wang, Pengkun Wang, Zhengyang Zhou, Zhe
 
 **ACM MM 2025 (Oral)**
 </div>
-<div class='paper-box-image'><a href='images/Dwt.png' target="_blank" rel="noopener" aria-label="Open original figure for Draw with Thought in color"><img src='images/Dwt.png' alt="Draw with Thought" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/Dwt.png' target="_blank" rel="noopener" aria-label="Open original figure for Draw with Thought in color"><img src='images/Dwt.png' alt="Draw with Thought" width="1685" height="680" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -144,7 +144,7 @@ Jiaming Ma†, **Zhiqing Cui†**, Binwu Wang, Pengkun Wang, Zhengyang Zhou, Zhe
 
 **Frontiers of Computer Science**
 </div>
-<div class='paper-box-image'><a href='images/TC.png' target="_blank" rel="noopener" aria-label="Open original figure for Prithvi-TC in color"><img src='images/TC.png' alt="Prithvi-TC" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/TC.png' target="_blank" rel="noopener" aria-label="Open original figure for Prithvi-TC in color"><img src='images/TC.png' alt="Prithvi-TC" width="1712" height="652" loading="lazy" decoding="async"></a></div>
 </div>
 
 </details>
@@ -167,7 +167,7 @@ Tao Yu†, Minghui Zhang†, **Zhiqing Cui†** (Project Leader), Hao Wang, Zhon
 
 † Equal contribution
 </div>
-<div class='paper-box-image'><a href='images/paperx.png' target="_blank" rel="noopener" aria-label="Open original figure for paperx in color"><img src='images/paperx.png' alt="paperx" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/paperx.png' target="_blank" rel="noopener" aria-label="Open original figure for paperx in color"><img src='images/paperx.png' alt="paperx" width="987" height="445" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -180,7 +180,7 @@ Tao Yu†, Minghui Zhang†, **Zhiqing Cui†** (Project Leader), Hao Wang, Zhon
 
 **Nature Communications — In submission**
 </div>
-<div class='paper-box-image'><a href='images/connect.png' target="_blank" rel="noopener" aria-label="Open original figure for Regional Barrier in color"><img src='images/connect.png' alt="Regional Barrier" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/connect.png' target="_blank" rel="noopener" aria-label="Open original figure for Regional Barrier in color"><img src='images/connect.png' alt="Regional Barrier" width="6054" height="3257" loading="lazy" decoding="async"></a></div>
 </div>
 
 </details>
@@ -201,7 +201,7 @@ Hanqing Wang, Mingyu Liu, Xiaoyu Chen, Chengwei Ma, Yiming Zhong, Wenti Yin, Yuh
 
 **NeurIPS 2026**
 </div>
-<div class='paper-box-image'><a href='images/videoafford.png' target="_blank" rel="noopener" aria-label="Open original figure for VideoAfford in color"><img src='images/videoafford.png' alt="VideoAfford" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/videoafford.png' target="_blank" rel="noopener" aria-label="Open original figure for VideoAfford in color"><img src='images/videoafford.png' alt="VideoAfford" width="1600" height="540" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -214,7 +214,7 @@ Hanqing Wang, Zhenhao Zhang, Kaiyang Ji, Mingyu Liu, Wenti Yin, Yuchao Chen, Zhi
 
 **ECCV 2026**
 </div>
-<div class='paper-box-image'><a href='images/dag.png' target="_blank" rel="noopener" aria-label="Open original figure for Diffusion Models are Open-World Affordance Learners in color"><img src='images/dag.png' alt="Diffusion Models are Open-World Affordance Learners" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/dag.png' target="_blank" rel="noopener" aria-label="Open original figure for Diffusion Models are Open-World Affordance Learners in color"><img src='images/dag.png' alt="Diffusion Models are Open-World Affordance Learners" width="1600" height="485" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -227,7 +227,7 @@ Siru Zhong, Yiqiu Liu, **Zhiqing Cui**, Zezhi Shao, Fei Wang, Qingsong Wen, Yuxu
 
 **ICML 2026**
 </div>
-<div class='paper-box-image'><a href='images/drop.png' target="_blank" rel="noopener" aria-label="Open original figure for DropoutTS in color"><img src='images/drop.png' alt="DropoutTS" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/drop.png' target="_blank" rel="noopener" aria-label="Open original figure for DropoutTS in color"><img src='images/drop.png' alt="DropoutTS" width="1202" height="411" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -240,7 +240,7 @@ Jiahao Yuan, Zixiang Di, **Zhiqing Cui**, Guisong Yang, Usman Naseem
 
 **ACL 2025 (Main)**
 </div>
-<div class='paper-box-image'><a href='images/Reflect.png' target="_blank" rel="noopener" aria-label="Open original figure for ReflectDiffu in color"><img src='images/Reflect.png' alt="ReflectDiffu" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/Reflect.png' target="_blank" rel="noopener" aria-label="Open original figure for ReflectDiffu in color"><img src='images/Reflect.png' alt="ReflectDiffu" width="1882" height="782" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -253,7 +253,7 @@ Jiahao Yuan, **Zhiqing Cui**, Hanqing Wang, Yuansheng Gao, Yucheng Zhou, Usman N
 
 **WWW 2026**
 </div>
-<div class='paper-box-image'><a href='images/Kardia.png' target="_blank" rel="noopener" aria-label="Open original figure for Kardia-R1 in color"><img src='images/Kardia.png' alt="Kardia-R1" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/Kardia.png' target="_blank" rel="noopener" aria-label="Open original figure for Kardia-R1 in color"><img src='images/Kardia.png' alt="Kardia-R1" width="1373" height="766" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -266,7 +266,7 @@ Hanqing Wang, Shaoyang Wang, Yiming Zhong, Zemin Yang, Jiamin Wang, **Zhiqing Cu
 
 **AAAI 2026 (Oral)**
 </div>
-<div class='paper-box-image'><a href='images/Affor.png' target="_blank" rel="noopener" aria-label="Open original figure for Affordance-R1 in color"><img src='images/Affor.png' alt="Affordance-R1" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/Affor.png' target="_blank" rel="noopener" aria-label="Open original figure for Affordance-R1 in color"><img src='images/Affor.png' alt="Affordance-R1" width="1645" height="792" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -279,7 +279,7 @@ Jiahao Yuan, Xingzhe Sun, Xing Yu, Jingwen Wang, Dehui Du, **Zhiqing Cui**, Zixi
 
 **XLLM@ACL 2025 (Shared Task, 3rd Place)**
 </div>
-<div class='paper-box-image paper-box-image--landscape'><a href='images/less-is-more-poster.png' target="_blank" rel="noopener" aria-label="Open original figure for Less is More poster in color"><img src='images/less-is-more-poster.png' alt="Less is More poster" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image paper-box-image--landscape'><a href='images/less-is-more-poster.png' target="_blank" rel="noopener" aria-label="Open original figure for Less is More poster in color"><img src='images/less-is-more-poster.png' alt="Less is More poster" width="3177" height="4493" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -292,7 +292,7 @@ Qingxiang Liu, **Zhiqing Cui**, Xiaoliang Luo, Yuqian Wu, Zhuoyang Jiang, Huaiyu
 
 **Findings of EMNLP 2026**
 </div>
-<div class='paper-box-image'><a href='images/ration.png' target="_blank" rel="noopener" aria-label="Open original figure for Rationale-Grounded in color"><img src='images/ration.png' alt="Rationale-Grounded" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/ration.png' target="_blank" rel="noopener" aria-label="Open original figure for Rationale-Grounded in color"><img src='images/ration.png' alt="Rationale-Grounded" width="1089" height="577" loading="lazy" decoding="async"></a></div>
 </div>
 
 </details>
@@ -312,7 +312,7 @@ Xinxiang Yin, Xinglang Zhang, Haodong Chen, **Zhiqing Cui**, Weidong Tang, Yuxua
 
 **arXiv preprint**
 </div>
-<div class='paper-box-image'><a href='images/anchor.png' target="_blank" rel="noopener" aria-label="Open original figure for Anchor framework overview in color"><img src='images/anchor.png' alt="Anchor framework overview" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/anchor.png' target="_blank" rel="noopener" aria-label="Open original figure for Anchor framework overview in color"><img src='images/anchor.png' alt="Anchor framework overview" width="2038" height="912" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -325,7 +325,7 @@ Weidong Tang, Ruiheng Wang, Jingxuan Zhang, Hexin Wang, Haoyuan Chen, Zhengfeiya
 
 **arXiv preprint**
 </div>
-<div class='paper-box-image'><a href='images/trinity.png' target="_blank" rel="noopener" aria-label="Open original figure for The Trinity overview in color"><img src='images/trinity.png' alt="The Trinity overview" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/trinity.png' target="_blank" rel="noopener" aria-label="Open original figure for The Trinity overview in color"><img src='images/trinity.png' alt="The Trinity overview" width="4600" height="2181" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -338,7 +338,7 @@ Jianyuan Zhong, Chenwei Wu, Zhaochen Yu, Xixian Jiang, Xuewei Li, Hao Xiao, Xili
 
 **arXiv preprint**
 </div>
-<div class='paper-box-image'><a href='images/discoveryrsi.png' target="_blank" rel="noopener" aria-label="Open original figure for DiscoveryRSI overview in color"><img src='images/discoveryrsi.png' alt="DiscoveryRSI overview" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/discoveryrsi.png' target="_blank" rel="noopener" aria-label="Open original figure for DiscoveryRSI overview in color"><img src='images/discoveryrsi.png' alt="DiscoveryRSI overview" width="823" height="567" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -351,7 +351,7 @@ Tao Yu, Yiming Ding, Shenghua Chai, Minghui Zhang, Zhongtian Luo, Xinming Wang, 
 
 **arXiv preprint**
 </div>
-<div class='paper-box-image'><a href='images/omni-deepsearch.png' target="_blank" rel="noopener" aria-label="Open original figure for Omni-DeepSearch in color"><img src='images/omni-deepsearch.png' alt="Omni-DeepSearch" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/omni-deepsearch.png' target="_blank" rel="noopener" aria-label="Open original figure for Omni-DeepSearch in color"><img src='images/omni-deepsearch.png' alt="Omni-DeepSearch" width="1600" height="800" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -364,7 +364,7 @@ Jiahao Yuan, Shangziqi Zhao, Jinyang Wu, Zhenglin Wang, **Zhiqing Cui**, Hanqing
 
 **arXiv preprint**
 </div>
-<div class='paper-box-image'><a href='images/prune-on-logic.png' target="_blank" rel="noopener" aria-label="Open original figure for Prune-on-Logic+ framework in color"><img src='images/prune-on-logic.png' alt="Prune-on-Logic+ framework" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/prune-on-logic.png' target="_blank" rel="noopener" aria-label="Open original figure for Prune-on-Logic+ framework in color"><img src='images/prune-on-logic.png' alt="Prune-on-Logic+ framework" width="1407" height="766" loading="lazy" decoding="async"></a></div>
 </div>
 
 <div class='paper-box'>
@@ -377,7 +377,7 @@ Jiahao Yuan, Zixiang Di, Shangzixin Zhao, **Zhiqing Cui**, Hanqing Wang, Guisong
 
 **arXiv preprint**
 </div>
-<div class='paper-box-image'><a href='images/cultural-palette.png' target="_blank" rel="noopener" aria-label="Open original figure for Cultural Palette architecture in color"><img src='images/cultural-palette.png' alt="Cultural Palette architecture" loading="lazy" decoding="async"></a></div>
+<div class='paper-box-image'><a href='images/cultural-palette.png' target="_blank" rel="noopener" aria-label="Open original figure for Cultural Palette architecture in color"><img src='images/cultural-palette.png' alt="Cultural Palette architecture" width="690" height="506" loading="lazy" decoding="async"></a></div>
 </div>
 
 </details>

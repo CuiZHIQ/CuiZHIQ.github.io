@@ -140,6 +140,7 @@ details[open] > summary::after { content: " −"; }
 .paper-box-image img {
   display: block;
   width: 100%;
+  height: auto;
   max-height: 340px;
   object-fit: contain;
   filter: grayscale(100%);
