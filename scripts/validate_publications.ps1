@@ -6,15 +6,15 @@ param(
 $ErrorActionPreference = "Stop"
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $aboutPath = Join-Path $repoRoot "_pages/about.md"
-$scssPath = Join-Path $repoRoot "assets/css/main.scss"
-$scriptsIncludePath = Join-Path $repoRoot "_includes/scripts.html"
-$newsScriptPath = Join-Path $repoRoot "assets/js/news-scroll.js"
+$cssPath = Join-Path $repoRoot "assets/css/home.css"
+$scriptsIncludePath = Join-Path $repoRoot "_layouts/home.html"
+$paperScriptPath = Join-Path $repoRoot "assets/js/publications.js"
 $visitorMapPath = Join-Path $repoRoot "_includes/visitor-map.html"
 $about = Get-Content -Raw -LiteralPath $aboutPath
-$scss = Get-Content -Raw -LiteralPath $scssPath
+$css = Get-Content -Raw -LiteralPath $cssPath
 $scriptsInclude = Get-Content -Raw -LiteralPath $scriptsIncludePath
-$newsScript = if (Test-Path -LiteralPath $newsScriptPath) {
-    Get-Content -Raw -LiteralPath $newsScriptPath
+$paperScript = if (Test-Path -LiteralPath $paperScriptPath) {
+    Get-Content -Raw -LiteralPath $paperScriptPath
 } else {
     ""
 }
@@ -123,13 +123,16 @@ function Assert-LocalImageReferences([string]$Markup, [string]$Root) {
 }
 
 if ($Check -in @("Content", "All")) {
-    Assert-True ($about.Contains('I have published over ten papers in leading journals and conferences.')) "About Me must mention the publication record."
+    $profile = Get-Content -Raw -LiteralPath (Join-Path $repoRoot "_includes/profile.html")
+    Assert-True ($about.Contains('HKUST') -and $about.Contains('Fall 2027') -and $about.Contains('Jize Zhang')) "HKUST PhD details are missing."
+    Assert-True ($about.Contains('IEEE Transactions on Multimedia (TMM)')) "Missing TMM service."
+    Assert-True ($about.Contains('layout: home') -and $scriptsInclude.Contains('include profile.html')) "Homepage profile layout is missing."
     Assert-BalancedTag $about "details"
     Assert-BalancedTag $about "div"
     Assert-BalancedContainerNesting $about
 
     $detailMatches = [regex]::Matches($about, '(?s)<details\b(?<attrs>[^>]*)>(?<body>.*?)</details\s*>')
-    Assert-True ($detailMatches.Count -eq 4) "Expected four details elements."
+    Assert-True ($detailMatches.Count -eq 6) "Expected disclosures for news, research collaborations and four publication groups."
 
     $publicationSections = [System.Collections.Generic.List[object]]::new()
     foreach ($detailMatch in $detailMatches) {
@@ -175,7 +178,7 @@ if ($Check -in @("Content", "All")) {
         @{ Title = 'First-Author Accepted Papers'; Papers = 7; Accepted = 7; Preprint = 0; Open = $true },
         @{ Title = 'First-Author Preprints'; Papers = 2; Accepted = 0; Preprint = 2; Open = $false },
         @{ Title = 'Co-Authored Papers'; Papers = 8; Accepted = 8; Preprint = 0; Open = $false },
-        @{ Title = 'preprint Papers'; Papers = 6; Accepted = 0; Preprint = 6; Open = $false }
+        @{ Title = 'Co-Authored Preprints'; Papers = 6; Accepted = 0; Preprint = 6; Open = $false }
     )
 
     foreach ($expected in $expectedSections) {
@@ -200,7 +203,7 @@ if ($Check -in @("Content", "All")) {
 
     Assert-True (([regex]::Matches($about, 'class="badge badge--accepted"')).Count -eq 15) "Expected 15 accepted badges."
     Assert-True (([regex]::Matches($about, 'class="badge badge--preprint"')).Count -eq 8) "Expected eight preprint badges."
-    Assert-True ($about.Contains('<div class="badge badge--accepted">ICLR 2027</div><img src=''images/scope-router.png''')) "SCOPE-Router must have an ICLR 2027 accepted badge."
+    Assert-True ($about -match '(?s)<div class="badge badge--accepted">ICLR 2027</div>(?:(?!<div class=''paper-box'').)*?<img src=''images/scope-router.png''') "Missing ICLR 2027 badge on scope-router."
     Assert-True (([regex]::Matches($about, 'class="badge"')).Count -eq 0) "Found an unclassified publication badge."
     Assert-True (-not $about.Contains('Assistant Professor [Wentao Zhang](https://github.com) (PKU) to develop automated research agents')) "Research Topics still contains the removed Wentao Zhang clause."
     Assert-True ($about.Contains('I have also collaborated with [Jiahao Yuan](https://jhcircle.github.io/) (ECNU).')) "Jiahao Yuan collaboration sentence is missing."
@@ -208,13 +211,12 @@ if ($Check -in @("Content", "All")) {
     Assert-True ($about.Contains('<em>2026.07 - 2026.11</em>, Evolvent AI.')) "Evolvent AI internship is missing."
     Assert-True ($about.Contains('[LLMSR@XLLM25: Less is More: Enhancing Structured Multi-Agent Reasoning via Quality-Guided Distillation](https://aclanthology.org/2025.xllm-1.23/)')) "Less is More title or official link is missing."
     Assert-True ($about.Contains('[Grounding 3D Affordance from Human-Object-Interaction Videos via Multimodal Large Language Model](https://openreview.net/forum?id=lSZXrNId2d)')) "VideoAfford must use its NeurIPS OpenReview title and link."
-    Assert-True ($about.Contains('<div class="badge badge--accepted">NeurIPS 2026</div><img src=''images/videoafford.png''')) "VideoAfford must have a NeurIPS 2026 accepted badge."
+    Assert-True ($about -match '(?s)<div class="badge badge--accepted">NeurIPS 2026</div>(?:(?!<div class=''paper-box'').)*?<img src=''images/videoafford.png''') "Missing NeurIPS 2026 badge on videoafford."
     Assert-True ($about.Contains('**NeurIPS 2026**')) "VideoAfford NeurIPS 2026 venue text is missing."
     Assert-True (-not $about.Contains('[VideoAfford: Grounding 3D Affordance from Human-Object-Interaction Videos via Multimodal Large Language Model](https://arxiv.org/abs/2602.09638)')) "The outdated VideoAfford arXiv entry is still present."
     Assert-True ($about.Contains('Jiahao Yuan, Xingzhe Sun, Xing Yu, Jingwen Wang, Dehui Du, **Zhiqing Cui**, Zixiang Di')) "Less is More author order is incorrect."
     Assert-True ($about.Contains('**XLLM@ACL 2025 (Shared Task, 3rd Place)**')) "Less is More venue is incorrect."
-    $lessIsMoreHeader = '<div class=''paper-box''><div class=''paper-box-image paper-box-image--landscape''><div><div class="badge badge--accepted">ACL 2025</div><img src=''images/less-is-more-poster.png'' alt="Less is More poster" width="100%"></div></div>'
-    Assert-True ($about.Contains($lessIsMoreHeader)) "Less is More ACL 2025 accepted badge or poster header is missing."
+    Assert-True ($about -match '(?s)<div class="badge badge--accepted">ACL 2025</div>(?:(?!<div class=''paper-box'').)*?<img src=''images/less-is-more-poster.png''') "Missing ACL 2025 badge on less-is-more-poster."
     Assert-True ($about.Contains('class=''paper-box-image paper-box-image--landscape''')) "Less is More landscape image container is missing."
     Assert-True ($about.Contains('src=''images/less-is-more-poster.png'' alt="Less is More poster"')) "Less is More official landscape poster is missing."
     Assert-True (([regex]::Matches($about, 'class="internship-item"')).Count -eq 2) "Expected two branded Internship rows."
@@ -285,15 +287,15 @@ if ($Check -in @("Content", "All")) {
     Assert-True (([regex]::Matches($about, [regex]::Escape('(Project Leader)'))).Count -eq 2) "Expected exactly two Project Leader labels."
     Assert-True (-not $about.Contains('<sup>*</sup> Equal contribution')) "Found the former asterisk equal-contribution note."
     Assert-True (-not $about.Contains('<sup>*</sup>')) "Found the former superscript asterisk author notation."
-    Assert-True (([regex]::Matches($about, 'class="news-scroll"')).Count -eq 1) "Expected exactly one News scroll viewport."
-    Assert-True ($about.Contains('data-news-scroll')) "News viewport is missing its behavior hook."
-    Assert-True ($about.Contains('tabindex="0"')) "News viewport is not keyboard focusable."
-    Assert-True ($about.Contains('aria-label="Latest news"')) "News viewport is missing its accessible label."
-    Assert-True ($about.Contains('*2026.08*: &nbsp;🎉🎉 My paper "EarthVerse" was published on arXiv. This work was completed during my research assistantship at MIT. Many thanks to Dingyi and Yihong!')) "EarthVerse MIT RA news item is missing."
+    $news = [regex]::Match($about, '(?s)<div class="news".*?</div>').Value
+    Assert-True (([regex]::Matches($news, '<time ')).Count -ge 15) "Missing news items."
+    Assert-True (([regex]::Matches(($news -split '<details')[0], '<time ')).Count -eq 3) "Expected three recent items before the archive."
+    Assert-True ($news.Contains("ICLR 2027") -and $news.Contains("Core Organizer and Contributor") -and $news.Contains("EarthVerse")) "Missing recent announcements."
+    Assert-True (([regex]::Matches($about, 'aria-label="Open original figure')).Count -eq 23) "Each paper must link to the original figure."
     Assert-True ($about.Contains('class=''paper-box-image paper-box-image--earthverse''')) "EarthVerse image container is missing its size modifier."
     Assert-True ($about.Contains('<span class="publication-highlight">✦ Initial Review Score · Top 0.6%</span>')) "Augur initial-review highlight is missing."
     Assert-True ($about.Contains('*2025.10*: Full Scholarship, AAAI-26 Undergraduate Consortium (UC) (USD 2,500).')) "AAAI UC scholarship amount is missing."
-    Assert-True ($about.Contains('I am a fourth-year undergraduate student (2023-2027)')) "About Me must identify Zhiqing Cui as a fourth-year undergraduate student."
+    Assert-True ($profile.Contains('Fourth-year undergraduate in Data Science')) "About Me must identify Zhiqing Cui as a fourth-year undergraduate student."
     Assert-True (-not $about.Contains('I am a third-year undergraduate student')) "The outdated third-year description must be removed."
     Assert-True ($about.Contains('*2026.03*: Excellent Conclusion (National Level), National Undergraduate Innovation and Entrepreneurship Training Program project on AI for Science (AI4S) (approx. USD 800 funding).')) "National innovation project funding amount is missing."
     Assert-True ($about.Contains('*2026.06*: Full Scholarship, ACL Diversity and Inclusion Subsidy (USD 1,800).')) "ACL D&I subsidy amount is missing."
@@ -313,39 +315,21 @@ if ($Check -in @("Content", "All")) {
 
 if ($Check -in @("Styles", "All")) {
     foreach ($selector in @('.publication-section', '.publication-summary', '.publication-count', '.badge--accepted', '.badge--preprint')) {
-        Assert-True ($scss.Contains($selector)) "Missing style selector: $selector"
+        Assert-True ($css.Contains($selector)) "Missing style selector: $selector"
     }
-    Assert-True ($scss.Contains('focus-visible')) "Missing keyboard focus styling."
-    Assert-True ($scss.Contains('grid-template-columns')) "Missing desktop publication grid."
-    Assert-True ($scss.Contains('overflow-wrap: anywhere')) "Missing narrow-screen overflow protection."
-    Assert-True ($scss.Contains('#1d4ed8')) "Missing accepted-paper blue."
-    Assert-True ($scss.Contains('#b45309')) "Missing preprint amber."
-    Assert-True ($scss.Contains('@media (max-width: 480px)')) "Missing narrow-mobile breakpoint."
-    foreach ($internshipStyle in @('.internship-list', '.internship-item', '.internship-logo', '.internship-logo--evolvent', '250px', '90px', '210px', '76px', 'object-fit: contain', 'overflow: hidden')) {
-        Assert-True ($scss.Contains($internshipStyle)) "Missing Internship style rule: $internshipStyle"
-    }
-    foreach ($newsStyle in @('.news-scroll', 'max-height: 14rem', 'overflow-y: auto', 'overscroll-behavior: contain', 'scroll-behavior: smooth', 'prefers-reduced-motion: reduce', 'max-height: 11rem')) {
-        Assert-True ($scss.Contains($newsStyle)) "Missing News style rule: $newsStyle"
-    }
-    foreach ($landscapeStyle in @('.paper-box-image--landscape', 'aspect-ratio: 16 / 9', 'object-fit: cover', 'object-position: top')) {
-        Assert-True ($scss.Contains($landscapeStyle)) "Missing landscape paper-image style rule: $landscapeStyle"
-    }
-    foreach ($earthverseStyle in @('.paper-box-image--earthverse', 'width: 92%', 'margin: 0 auto')) {
-        Assert-True ($scss.Contains($earthverseStyle)) "Missing EarthVerse image style rule: $earthverseStyle"
-    }
-    foreach ($highlightStyle in @('.publication-highlight', 'color: #5f87aa', 'border: 1px solid rgba(95, 135, 170, 0.35)')) {
-        Assert-True ($scss.Contains($highlightStyle)) "Missing publication highlight style rule: $highlightStyle"
-    }
-    foreach ($researchStyle in @('.research-experience-list', '.research-experience-item', '.research-experience-logo', 'grid-template-columns: 220px minmax(0, 1fr)', 'width: 220px', 'height: 90px', 'width: 210px', 'height: 76px')) {
-        Assert-True ($scss.Contains($researchStyle)) "Missing Research Experience style rule: $researchStyle"
+    Assert-True ($css.Contains('focus-visible')) "Missing keyboard focus styling."
+    Assert-True ($css.Contains('grid-template-columns')) "Missing desktop publication grid."
+    Assert-True ($css.Contains('overflow-wrap: anywhere')) "Missing narrow-screen overflow protection."
+    foreach ($selector in @('.publication-filters', 'filter: grayscale(100%)', 'object-fit: contain', '.paper-actions', '.news time', '.news details[open]', '.internship-item', '.research-experience-item', '.portrait', '@media (max-width: 600px)')) {
+        Assert-True ($css.Contains($selector)) "Missing homepage style: $selector"
     }
 }
 
 if ($Check -in @("Behavior", "All")) {
-    Assert-True (Test-Path -LiteralPath $newsScriptPath -PathType Leaf) "Missing News behavior script."
-    Assert-True ($scriptsInclude.Contains('<script src="assets/js/news-scroll.js" defer></script>')) "News behavior script is not loaded by the site."
-    foreach ($token in @('data-news-scroll', '4000', '8000', 'prefers-reduced-motion: reduce', 'mouseenter', 'focusin', 'wheel', 'pointerdown', 'scrollTo')) {
-        Assert-True ($newsScript.Contains($token)) "Missing News behavior token: $token"
+    Assert-True ($scriptsInclude.Contains('assets/js/publications.js')) "Publication filters are not loaded."
+    Assert-True ($scriptsInclude.Contains('include analytics.html')) "Analytics is missing."
+    foreach ($token in @('aria-pressed', 'aria-controls', 'showGroup', 'group.open', 'filters.hidden', 'paper-actions', '/pdf/')) {
+        Assert-True ($paperScript.Contains($token)) "Missing publication behavior: $token"
     }
 }
 

@@ -1,0 +1,23 @@
+<header id="about-me">
+  <img class="portrait" src="{{ site.author.avatar | relative_url }}" alt="Black cat against a blue sky">
+  <h1>{{ site.author.name }}
+    <svg aria-hidden="true" viewBox="0 0 60 60" fill="none" stroke="#315879" stroke-width="1.7" stroke-linecap="round">
+    <g transform="rotate(20 30 30)"><circle cx="30" cy="30" r="20" fill="#e2f2fa"/><ellipse cx="30" cy="30" rx="9" ry="20"/><path d="M10 30h40M13 19q17 7 34 0M13 41q17-7 34 0"/></g>
+    <path d="M14 29C-19 62 58 29 57 14Q57 9 42 14" stroke="#fff" stroke-width="5"/><path d="M14 29C-19 62 58 29 57 14Q57 9 42 14" stroke="#32648b"/><path fill="#edaf45" stroke="#cd842a" d="M47 2l2.3 6.7L56 11l-6.7 2.3L47 20l-2.3-6.7L38 11l6.7-2.3z"/></svg>
+  </h1>
+  <p class="position">Fourth-year undergraduate in Data Science</p>
+  <p class="schools">University of Reading and Nanjing University of Information Science and Technology</p>
+  <div class="contacts">
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    <span aria-hidden="true">·</span>
+    <a href="mailto:dh803755@student.reading.ac.uk">dh803755@student.reading.ac.uk</a>
+  </div>
+  <nav aria-label="Profile links">
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="https://arxiv.org/search/?query=Cui%2C+Zhiqing&amp;searchtype=author">arXiv</a>
+    <a href="#-news">News</a>
+    <a href="#-publications">Publications</a>
+    <a href="#-research-experiences">Experience</a>
+  </nav>
+</header>

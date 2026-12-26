@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+    <link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+    <script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>
+  </head>
+  <body id="top">
+    {% include profile.html %}
+    <main>{{ content }}</main>
+    <footer>
+      <span>{{ site.author.name }}</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    {% include analytics.html %}
+  </body>
+</html>
