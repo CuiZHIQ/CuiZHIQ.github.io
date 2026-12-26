@@ -19,7 +19,7 @@ redirect_from:
 
 # About Me
 
-Hello! I am a fourth-year undergraduate student (2023-2027) pursuing a dual degree program at the University of Reading and Nanjing University of Information Science and Technology, majoring in Data Science. I have published over ten papers in leading journals and conferences. I warmly welcome opportunities for remote or onsite industrial and research internships. Please feel free to contact me via email at <a href="mailto:zhiqing@nuist.edu.cn">zhiqing@nuist.edu.cn</a> or <a href="mailto:dh803755@student.reading.ac.uk">dh803755@student.reading.ac.uk</a>.
+Hello! I am a fourth-year undergraduate student (2023-2027) pursuing a dual degree program at the University of Reading and Nanjing University of Information Science and Technology, majoring in Data Science. I have published over ten papers in leading journals and conferences. I will join the Hong Kong University of Science and Technology (HKUST) as a PhD student in Fall 2027, advised by Professor [Jize Zhang](https://seng.hkust.edu.hk/about/people/faculty/jize-zhang). I warmly welcome opportunities for remote or onsite industrial and research internships. Please feel free to contact me via email at <a href="mailto:zhiqing@nuist.edu.cn">zhiqing@nuist.edu.cn</a> or <a href="mailto:dh803755@student.reading.ac.uk">dh803755@student.reading.ac.uk</a>.
 
 # 🚀 Research Aim
 My research interests lie at the intersection of AI for Earth Science (AI4Earth), spatiotemporal data mining, and the reasoning, scheduling, and memory capabilities of LLM agents. I am dedicated to applying these techniques, along with multimodal reasoning, to large-scale real-world scenarios like air pollution management, ultimately aiming to deepen our understanding of the Earth's environment.
@@ -29,6 +29,8 @@ Over the past year, I worked on spatiotemporal data mining with Assistant Profes
 
 # 🔥 News 
 <div class="news-scroll" data-news-scroll tabindex="0" aria-label="Latest news" markdown="1">
+- *2026.12*: &nbsp;🎉🎉 Our paper "[SCOPE-Router](https://arxiv.org/abs/2608.12127)" was accepted at **ICLR 2027**! Many thanks to Tao for the wonderful collaboration!
+- *2026.12*: &nbsp;🎉🎉 I am honored to serve as a Core Organizer and Contributor of [Science’s Last Exam (SLE)](https://sciences-last-exam.org/)!
 - *2026.08*: &nbsp;🎉🎉 My paper "EarthVerse" was published on arXiv. This work was completed during my research assistantship at MIT. Many thanks to Dingyi and Yihong!
 - *2026.06*: &nbsp;🏆🏆 Received full funding from the KDD Undergraduate Consortium and Travel Grant. See you on the beautiful Jeju Island. Thanks to KDD!
 - *2026.06*: &nbsp;🏆🏆 Received full funding from the Association for Computational Linguistics in recognition of exceptional contributions and accomplishments. Thanks to ACL!
@@ -49,8 +51,21 @@ Over the past year, I worked on spatiotemporal data mining with Assistant Profes
 <details class="publication-section" open markdown="1">
 <summary class="publication-summary">
   <span class="publication-summary-title">First-Author Accepted Papers</span>
-  <span class="publication-count">6 papers</span>
+  <span class="publication-count">7 papers</span>
 </summary>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--accepted">ICLR 2027</div><img src='images/scope-router.png' alt="SCOPE-Router" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SCOPE-Router: Cost-Aware Open-Set VLM Routing for Execution-Oriented Tasks](https://arxiv.org/abs/2608.12127)
+
+Tao Yu†, Yifei Qu†, **Zhiqing Cui†** (Project Leader), Pengfei Zhou, Zhongtian Luo, Yujia Yang, Shenghua Chai, Haopeng Jin, Zhenghao Zhang, Xinming Wang, Hongzhu Yi, Wangbo Zhao, Zhenglin Wan, Yan Huang, Yeshani, Jinwen Luo, Yang You
+
+**ICLR 2027**
+
+† Equal contribution
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image paper-box-image--earthverse'><div><div class="badge badge--accepted">NeurIPS FMTS 2026</div><img src='images/earthverse.png' alt="EarthVerse" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -128,21 +143,8 @@ Jiaming Ma†, **Zhiqing Cui†**, Binwu Wang, Pengkun Wang, Zhengyang Zhou, Zhe
 <details class="publication-section" markdown="1">
 <summary class="publication-summary">
   <span class="publication-summary-title">First-Author Preprints</span>
-  <span class="publication-count">3 papers</span>
+  <span class="publication-count">2 papers</span>
 </summary>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv</div><img src='images/scope-router.png' alt="SCOPE-Router" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[SCOPE-Router: Cost-Aware Open-Set VLM Routing for Execution-Oriented Tasks](https://arxiv.org/abs/2608.12127)
-
-Tao Yu†, Yifei Qu†, **Zhiqing Cui†** (Project Leader), Pengfei Zhou, Zhongtian Luo, Yujia Yang, Shenghua Chai, Haopeng Jin, Zhenghao Zhang, Xinming Wang, Hongzhu Yi, Wangbo Zhao, Zhenglin Wan, Yan Huang, Yeshani, Jinwen Luo, Yang You
-
-**arXiv preprint**
-
-† Equal contribution
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv</div><img src='images/paperx.png' alt="paperx" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -270,7 +272,7 @@ Qingxiang Liu, **Zhiqing Cui**, Xiaoliang Luo, Yuqian Wu, Zhuoyang Jiang, Huaiyu
 <details class="publication-section" markdown="1">
 <summary class="publication-summary">
   <span class="publication-summary-title">preprint Papers</span>
-  <span class="publication-count">4 papers</span>
+  <span class="publication-count">6 papers</span>
 </summary>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv</div><img src='images/anchor.png' alt="Anchor framework overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -286,7 +288,7 @@ Xinxiang Yin, Xinglang Zhang, Haodong Chen, **Zhiqing Cui**, Weidong Tang, Yuxua
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv</div><img src='images/trinity.png' alt="The Trinity overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Create, Evolve, and Explore: A Trinity Recursive Self-Improvement Framework for Multimodal Agents](https://arxiv.org/abs/2610.36077)
+[The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents](https://arxiv.org/abs/2610.36077)
 
 Weidong Tang, Ruiheng Wang, Jingxuan Zhang, Hexin Wang, Haoyuan Chen, Zhengfeiyang Zhang, Yixing Ma, Zichen Jiang, Ziyu Guo, Haodong Li, Zhengbo Jiao, **Zhiqing Cui**, Xinxiang Yin, Shuo Liang, Zhenglin Wan, Hongzhan Lin, Wangbo Zhao, Kaipeng Zhang, Pengfei Zhou, Odin Zhang, Yang You
 
@@ -311,6 +313,28 @@ Jianyuan Zhong, Chenwei Wu, Zhaochen Yu, Xixian Jiang, Xuewei Li, Hao Xiao, Xili
 [Omni-DeepSearch: A Benchmark for Audio-Driven Omni-Modal Deep Search](https://arxiv.org/abs/2605.08762)
 
 Tao Yu, Yiming Ding, Shenghua Chai, Minghui Zhang, Zhongtian Luo, Xinming Wang, Xinlong Chen, Zhaolu Kang, Junhao Gong, Yuxuan Zhou, Haopeng Jin, **Zhiqing Cui**, Jiabing Yang, YiFan Zhang, Hongzhu Yi, Zheqi He, Xi Yang, Yan Huang, Liang Wang
+
+**arXiv preprint**
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv</div><img src='images/prune-on-logic.png' alt="Prune-on-Logic+ framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning](https://arxiv.org/abs/2505.14582)
+
+Jiahao Yuan, Shangziqi Zhao, Jinyang Wu, Zhenglin Wang, **Zhiqing Cui**, Hanqing Wang
+
+**arXiv preprint**
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--preprint">arXiv</div><img src='images/cultural-palette.png' alt="Cultural Palette architecture" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Cultural Palette: Pluralising Culture Alignment via Multi-agent Palette](https://arxiv.org/abs/2412.11167)
+
+Jiahao Yuan, Zixiang Di, Shangzixin Zhao, **Zhiqing Cui**, Hanqing Wang, Guisong Yang, Usman Naseem
 
 **arXiv preprint**
 </div>
@@ -359,7 +383,7 @@ Tao Yu, Yiming Ding, Shenghua Chai, Minghui Zhang, Zhongtian Luo, Xinming Wang, 
 </div>
 
 # 🎓 Services
-- **Journal Reviewer**: Neurocomputing; IEEE Transactions on Neural Networks and Learning Systems (TNNLS); npj Artificial Intelligence; IEEE Journal of Biomedical and Health Informatics (JBHI); IEEE Transactions on Audio, Speech and Language Processing (TASLPRO)
+- **Journal Reviewer**: Neurocomputing; IEEE Transactions on Neural Networks and Learning Systems (TNNLS); npj Artificial Intelligence; IEEE Journal of Biomedical and Health Informatics (JBHI); IEEE Transactions on Audio, Speech and Language Processing (TASLPRO); IEEE Transactions on Multimedia (TMM)
 - **Conference Reviewer**: Annual Meeting of the Association for Computational Linguistics (ACL); International Joint Conference on Artificial Intelligence (IJCAI); International Conference on Machine Learning (ICML); Conference on Neural Information Processing Systems (NeurIPS); AAAI Conference on Artificial Intelligence (AAAI); International Conference on Learning Representations (ICLR); The ACM Web Conference (WWW); IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 
 # 💻 Internships

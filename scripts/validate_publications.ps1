@@ -169,13 +169,13 @@ if ($Check -in @("Content", "All")) {
 
     Assert-True ($publicationSections.Count -eq 4) "Expected four publication-section disclosures."
     Assert-True (([regex]::Matches($about, 'class="publication-summary"')).Count -eq 4) "Expected four publication summaries."
-    Assert-True (([regex]::Matches($about, 'class=[''"]paper-box[''"]')).Count -eq 21) "Expected 21 paper cards."
+    Assert-True (([regex]::Matches($about, 'class=[''"]paper-box[''"]')).Count -eq 23) "Expected 23 paper cards."
 
     $expectedSections = @(
-        @{ Title = 'First-Author Accepted Papers'; Papers = 6; Accepted = 6; Preprint = 0; Open = $true },
-        @{ Title = 'First-Author Preprints'; Papers = 3; Accepted = 0; Preprint = 3; Open = $false },
+        @{ Title = 'First-Author Accepted Papers'; Papers = 7; Accepted = 7; Preprint = 0; Open = $true },
+        @{ Title = 'First-Author Preprints'; Papers = 2; Accepted = 0; Preprint = 2; Open = $false },
         @{ Title = 'Co-Authored Papers'; Papers = 8; Accepted = 8; Preprint = 0; Open = $false },
-        @{ Title = 'preprint Papers'; Papers = 4; Accepted = 0; Preprint = 4; Open = $false }
+        @{ Title = 'preprint Papers'; Papers = 6; Accepted = 0; Preprint = 6; Open = $false }
     )
 
     foreach ($expected in $expectedSections) {
@@ -198,8 +198,9 @@ if ($Check -in @("Content", "All")) {
     $openSections = @($publicationSections | Where-Object { $_.IsOpen })
     Assert-True ($openSections.Count -eq 1 -and $openSections[0].Title -eq 'First-Author Accepted Papers') "Only First-Author Accepted Papers may be open by default."
 
-    Assert-True (([regex]::Matches($about, 'class="badge badge--accepted"')).Count -eq 14) "Expected 14 accepted badges."
-    Assert-True (([regex]::Matches($about, 'class="badge badge--preprint"')).Count -eq 7) "Expected seven preprint badges."
+    Assert-True (([regex]::Matches($about, 'class="badge badge--accepted"')).Count -eq 15) "Expected 15 accepted badges."
+    Assert-True (([regex]::Matches($about, 'class="badge badge--preprint"')).Count -eq 8) "Expected eight preprint badges."
+    Assert-True ($about.Contains('<div class="badge badge--accepted">ICLR 2027</div><img src=''images/scope-router.png''')) "SCOPE-Router must have an ICLR 2027 accepted badge."
     Assert-True (([regex]::Matches($about, 'class="badge"')).Count -eq 0) "Found an unclassified publication badge."
     Assert-True (-not $about.Contains('Assistant Professor [Wentao Zhang](https://github.com) (PKU) to develop automated research agents')) "Research Topics still contains the removed Wentao Zhang clause."
     Assert-True ($about.Contains('I have also collaborated with [Jiahao Yuan](https://jhcircle.github.io/) (ECNU).')) "Jiahao Yuan collaboration sentence is missing."
@@ -229,6 +230,10 @@ if ($Check -in @("Content", "All")) {
     Assert-True (-not $about.Contains('](https://github.com)')) "Found a placeholder GitHub homepage link."
 
     $expectedPaperLinks = @(
+        '[SCOPE-Router: Cost-Aware Open-Set VLM Routing for Execution-Oriented Tasks](https://arxiv.org/abs/2608.12127)',
+        '[The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents](https://arxiv.org/abs/2610.36077)',
+        '[Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning](https://arxiv.org/abs/2505.14582)',
+        '[Cultural Palette: Pluralising Culture Alignment via Multi-agent Palette](https://arxiv.org/abs/2412.11167)',
         '[EarthVerse: Benchmarking Scientific Agents Across Dynamic Earth Systems and Natural Hazards](https://arxiv.org/abs/2608.23525)',
         '[Augur: Modeling Covariate Causal Associations in Time Series via Large Language Models](https://arxiv.org/abs/2510.07858)',
         '[Causal Learning Meet Covariates: Empowering Lightweight and Effective Nationwide Air Quality Forecasting](https://doi.org/10.24963/ijcai.2025/353)',
