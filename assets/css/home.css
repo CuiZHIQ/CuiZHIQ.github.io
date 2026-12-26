@@ -143,7 +143,6 @@ details[open] > summary::after { content: " −"; }
   height: auto;
   max-height: 340px;
   object-fit: contain;
-  filter: grayscale(100%);
 }
 
 .research-experience-item, .internship-item {

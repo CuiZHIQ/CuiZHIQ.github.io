@@ -320,7 +320,8 @@ if ($Check -in @("Styles", "All")) {
     Assert-True ($css.Contains('focus-visible')) "Missing keyboard focus styling."
     Assert-True ($css.Contains('grid-template-columns')) "Missing desktop publication grid."
     Assert-True ($css.Contains('overflow-wrap: anywhere')) "Missing narrow-screen overflow protection."
-    foreach ($selector in @('.publication-filters', 'filter: grayscale(100%)', 'object-fit: contain', '.paper-actions', '.news time', '.news details[open]', '.internship-item', '.research-experience-item', '.portrait', '@media (max-width: 600px)')) {
+    Assert-True ($css -notmatch '(?s)\.paper-box-image[^{]*\{[^}]*grayscale\(') "Publication figures must retain their original colors."
+    foreach ($selector in @('.publication-filters', '.paper-box-image img', 'object-fit: contain', '.paper-actions', '.news time', '.news details[open]', '.internship-item', '.research-experience-item', '.portrait', '@media (max-width: 600px)')) {
         Assert-True ($css.Contains($selector)) "Missing homepage style: $selector"
     }
 }
