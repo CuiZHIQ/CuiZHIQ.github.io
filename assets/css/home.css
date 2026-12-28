@@ -139,10 +139,15 @@ details[open] > summary::after { content: " −"; }
 .paper-box-image a { display: block; color: #111; margin-top: 20px; cursor: zoom-in; }
 .paper-box-image img {
   display: block;
-  width: 100%;
+  max-width: 100%;
   height: auto;
-  max-height: 340px;
+  margin-inline: auto;
   object-fit: contain;
+}
+/* Keep the Less is More poster at its original preview size. */
+.paper-box-image--landscape img {
+  width: 100%;
+  max-height: 340px;
 }
 
 .research-experience-item, .internship-item {
@@ -187,6 +192,7 @@ footer {
   .news time { font-size: 13px; }
   li, .call, #-research-topics p { font-size: 16px; }
   .paper-box { padding: 17px; }
+  .paper-box-image:not(.paper-box-image--landscape) { margin-inline: -8px; }
   .badge { font-size: 12px; margin-left: 9px; padding: 3px 9px; }
   .paper-box-text p:first-child { font-size: 19px; }
   .paper-box-text { font-size: 15px; }
